@@ -1,6 +1,10 @@
-OrderSystem (D1) – C# + ASP.NET Core (Minimal API) + MySQL
-==========================================================
-Školní projekt PV – ukázka objednávkového systému splňující zadání D1 (Repository pattern) a požadavky na práci s RDBMS.
+===========================================================
+PROJEKT: Databázová aplikace - OrderSystem
+ZADÁNÍ: D1 - DAO
+AUTOR: Martin Landa
+PŘEDMĚT: PV
+ROK: 2026
+===========================================================
 
 Co to umí
 ---------
